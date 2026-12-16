@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-primary: #0b612e;
+  --color-primary-container: #2d7a44;
+  --color-on-primary: #ffffff;
+  
+  --color-secondary: #904d00;
+  --color-secondary-container: #ffa454;
+  --color-on-secondary: #ffffff;
+  
+  --color-tertiary: #745b00;
+  --color-tertiary-container: #cda72c;
+  
+  --color-background: #fff8f5;
+  --color-surface: #fff8f5;
+  --color-surface-container: #feeadc;
+  --color-surface-container-low: #f5f4ef;
+  --color-surface-container-high: #f8e5d7;
+  
+  --color-outline: #707a6f;
+  --color-outline-variant: #bfc9bd;
+  --color-error: #ba1a1a;
+
+  /* Paleta "feira"/"citrus" — usada em checkout/carrinho e outras telas.
+     Tailwind v4 lê cores só daqui (via @theme); tailwind.config.ts é
+     legado e não é carregado sem um @config apontando pra ele, então
+     bg-feira-600/text-feira-700/etc ficavam sem efeito (texto branco em
+     botão sem fundo = invisível) até essas linhas existirem. */
+  --color-feira-50: #f0fdf4;
+  --color-feira-100: #dcfce7;
+  --color-feira-200: #bbf7d0;
+  --color-feira-500: #22c55e;
+  --color-feira-600: #16a34a;
+  --color-feira-700: #15803d;
+  --color-feira-800: #166534;
+  --color-feira-900: #14532d;
+  --color-citrus-500: #f97316;
+  --color-citrus-600: #ea580c;
+
+  /* Spacing & Sizing */
+  --spacing-xl: 64px;
+  --spacing-lg: 40px;
+  --spacing-md: 24px;
+  --spacing-sm: 12px;
+  --spacing-xs: 4px;
+
+  /* Fonts */
+  --font-display: var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Be Vietnam Pro", sans-serif;
+}
+
+/* Custom Base Styles */
+@layer base {
+  html, body {
+    height: 100%;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: var(--color-background);
+    color: #1b1c19;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  ::selection {
+    background-color: #125d30;
+    color: #ffffff;
+  }
+
+  ::-moz-selection {
+    background-color: #125d30;
+    color: #ffffff;
+  }
+}
+
+/* Scrollbar Utility */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes progressBar {
+  from { width: 0% }
+  to   { width: 100% }
+}

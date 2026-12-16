@@ -1,0 +1,553 @@
+.page {
+  background-color: var(--color-surface);
+  min-height: 100vh;
+}
+
+.main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px 80px 80px;
+}
+
+.hero {
+  margin-bottom: 64px;
+}
+
+.heroImage {
+  position: relative;
+  height: 480px;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.heroImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.3) 50%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 80px;
+}
+
+.heroBadge {
+  background: var(--color-secondary-container);
+  color: white;
+  padding: 4px 16px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  width: fit-content;
+  margin-bottom: 16px;
+}
+
+.heroOverlay h1 {
+  color: white;
+  font-size: 56px;
+  font-weight: 800;
+  max-width: 600px;
+  margin-bottom: 24px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.heroOverlay p {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 20px;
+  max-width: 450px;
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+.heroBtn {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 16px 40px;
+  border-radius: 9999px;
+  font-size: 18px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 10px 25px -5px rgba(11, 97, 46, 0.4);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  width: fit-content;
+}
+
+.heroBtn:hover {
+  transform: scale(1.05) translateY(-4px);
+  box-shadow: 0 20px 30px -10px rgba(11, 97, 46, 0.6);
+  background-color: #0d7a3a;
+  opacity: 1;
+}
+
+.heroBtn svg {
+  transition: transform 0.3s ease;
+}
+
+.heroBtn:hover svg {
+  transform: translateX(6px);
+}
+
+.categories {
+  margin-bottom: 64px;
+}
+
+.bentoGrid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  border: 1px solid var(--color-outline-variant);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.cardHeader h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.mapPreview {
+  position: relative;
+  height: 180px;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  filter: grayscale(0.5);
+  transition: filter 0.3s;
+}
+
+.mapPreview:hover {
+  filter: grayscale(0);
+}
+
+.mapPreview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mapLabel {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: white;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 10px;
+  font-weight: 800;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.fairInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.infoRow {
+  display: flex;
+  gap: 12px;
+  color: var(--color-on-surface-variant);
+}
+
+.infoRow p {
+  font-size: 13px;
+}
+
+.btnOutline {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid var(--color-primary);
+  background: transparent;
+  color: var(--color-primary);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnOutline:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+.featuredProducer {
+  background: rgba(18, 110, 25, 0.05);
+  border-color: rgba(18, 110, 25, 0.1);
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--color-primary);
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 9999px;
+}
+
+.producerHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid white;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #fbbc04;
+}
+
+.rating span {
+  color: var(--color-on-surface-variant);
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+.quote {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--color-on-surface-variant);
+  margin-bottom: 20px;
+}
+
+.miniProducts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.miniItem {
+  background: white;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.miniItem img {
+  width: 100%;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.miniItem p {
+  font-size: 10px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.miniItem span {
+  font-size: 10px;
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.btnSecondary {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: white;
+  color: var(--color-on-surface);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sectionHeader h2 {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.viewAll {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.bannersGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.banner {
+  position: relative;
+  height: 160px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.banner:hover img {
+  transform: scale(1.1);
+}
+
+.bannerContent {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.bannerContent span {
+  color: white;
+  font-weight: 800;
+  text-align: center;
+}
+
+.recipesSection {
+  margin-top: 24px;
+}
+
+.recipesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.recipeCard {
+  display: flex;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--color-outline-variant);
+  transition: transform 0.2s;
+}
+
+.recipeCard:hover {
+  transform: translateY(-4px);
+}
+
+.recipeImage {
+  width: 40%;
+}
+
+.recipeImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recipeInfo {
+  width: 60%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.recipeInfo h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.recipeInfo p {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  margin-bottom: 16px;
+}
+
+.recipeTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.recipeTags span {
+  background: var(--color-surface-container);
+  color: var(--color-on-surface-variant);
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+}
+
+.buyIngredients {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-secondary);
+  font-weight: 700;
+  font-size: 13px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  width: fit-content;
+}
+
+@media (max-width: 1200px) {
+  .main {
+    padding: 24px 40px;
+  }
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1000px) {
+  .bentoGrid {
+    grid-template-columns: 1fr;
+  }
+  .heroOverlay {
+    padding: 0 40px;
+  }
+  .heroOverlay h1 {
+    font-size: 36px;
+  }
+}
+
+.dualBannerGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.dualBannerCard {
+  border-radius: 20px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 200px;
+  border: 1px solid var(--color-outline-variant);
+}
+
+.dualBannerImage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+  min-height: 200px;
+  background-size: cover;
+  background-position: center;
+}
+
+.dualBannerText {
+  background: white;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 20px;
+  }
+  .heroImage {
+    height: 300px;
+  }
+  .heroOverlay h1 {
+    font-size: 28px;
+  }
+  .productsGrid {
+    grid-template-columns: 1fr;
+  }
+  .bannersGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .recipesGrid {
+    grid-template-columns: 1fr;
+  }
+  .dualBannerGrid {
+    grid-template-columns: 1fr;
+  }
+  .dualBannerCard {
+    grid-template-columns: 1fr;
+  }
+  .dualBannerImage {
+    min-height: 140px;
+  }
+}

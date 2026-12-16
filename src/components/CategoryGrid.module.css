@@ -1,0 +1,56 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 8px 16px 16px 16px;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  min-width: 80px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.item:hover {
+  transform: translateY(-4px);
+}
+
+.iconWrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.item:hover .iconWrapper {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+@media (max-width: 600px) {
+  .iconWrapper {
+    width: 64px;
+    height: 64px;
+  }
+}
